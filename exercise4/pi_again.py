@@ -66,7 +66,7 @@ def simulation(N_samples):
 
 pi_approx, mean, error = simulation(100000)
 
-blocksizes = np.linspace(1000, 50000, 30).astype(int)
+blocksizes = [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048]
 
 blocked_mean = []
 blocked_error = []
@@ -84,6 +84,6 @@ mean_jk, error_jk = jackknife_estimation(np.mean, pi_approx, 33000)
 
 print(mean_jk, error_jk)
 
-plt.semilogx(blocksizes, blocked_mean)
+plt.plot(blocksizes, blocked_mean)
 plt.title(f"elapsed time : {elapsed_time:.2f} s")
 plt.show()
