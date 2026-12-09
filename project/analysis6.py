@@ -47,6 +47,7 @@ plt.ylabel("acceptance",fontsize = 15)
 plt.xlabel("beta" , fontsize = 15) 
 plt.tick_params("both" ,labelsize = 15) 
 plt.title("acceptance at h=0" , fontsize = 15) 
+plt.savefig("accpetance_h0.jpeg")
 plt.show() 
 
 
@@ -59,6 +60,7 @@ plt.ylabel("acceptance",fontsize = 15)
 plt.xlabel("beta" , fontsize = 15) 
 plt.tick_params("both" ,labelsize = 15) 
 plt.title("acceptance at h=0.1",fontsize = 15)
+plt.savefig("acceptance_h_1.jpeg")
 plt.show() 
 
 
@@ -71,4 +73,5 @@ plt.ylabel("acceptance",fontsize = 15)
 plt.xlabel("beta" , fontsize = 15) 
 plt.tick_params("both" ,labelsize = 15) 
 plt.title(f"acceptance at h=0.2" ,fontsize = 15)
+plt.savefig("acceptance_h_2.jpeg")
 plt.show() 
