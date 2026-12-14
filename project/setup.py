@@ -170,21 +170,4 @@ for h in fields:
                 L, {})[float(beta)] = simulation_result
 
 save_results_csv(results)
-exit()
-# Plot magnetization susceptibility
-fig, axes = plt.subplots(1, 3, figsize=(15, 4))
 
-for ax, h in zip(axes, fields):
-    for L in sizes:
-        chi = [r["chi_M"] for r in results[(h, L)]]
-
-        ax.plot(betas, chi, "o-", label=f"L={L}")
-
-    ax.set_title(f"h = {h}")
-    ax.set_xlabel(r"$\beta$")
-    ax.set_ylabel(r"$\chi_M$")
-    ax.grid(alpha=0.3)
-    ax.legend()
-
-plt.tight_layout()
-plt.show()
