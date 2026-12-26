@@ -18,6 +18,7 @@ plt.legend(fontsize=15)
 plt.xlabel(r"$\beta$", fontsize=15)
 plt.ylabel("action density", fontsize=15)
 plt.tick_params("both", labelsize=15)
+plt.savefig("density_h0.jpeg")
 plt.show()
 
 
@@ -31,6 +32,7 @@ plt.legend(fontsize=15)
 plt.xlabel(r"$\beta$", fontsize=15)
 plt.ylabel("action density", fontsize=15)
 plt.tick_params("both", labelsize=15)
+plt.savefig("density_h1.jpeg")
 plt.show()
 
 
@@ -44,4 +46,5 @@ plt.legend(fontsize=15)
 plt.xlabel(r"$\beta$", fontsize=15)
 plt.ylabel("action density", fontsize=15)
 plt.tick_params("both", labelsize=15)
+plt.savefig("density_h2.jpeg")
 plt.show()

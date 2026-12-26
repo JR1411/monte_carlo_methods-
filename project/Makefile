@@ -18,6 +18,6 @@ acc :
 
 
 fluc : 
-	python fluctuation.py 
+	python flactuation.py 
 
 
